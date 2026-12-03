@@ -64,7 +64,6 @@ services:
       context: contrib/images/bitcoindsim/
       dockerfile: ./Dockerfile
     image: babylonlabs-io/bitcoindsim:latest
-    platform: linux/amd64
     container_name: bitcoindsim
     networks:
       localnet:
@@ -90,7 +89,6 @@ services:
   electrs:
     image: mempool/electrs:v3.1.0
     container_name: electrs
-    platform: linux/amd64
     networks:
       localnet:
         ipv4_address: 192.168.10.31
